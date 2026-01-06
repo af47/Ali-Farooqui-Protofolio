@@ -1,0 +1,192 @@
+/* General Body Styles */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: #1a1a2e; /* Dark background */
+    color: #e0e0e0; /* Light text for dark mode */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container */
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: #1E3A8A; /* A darker, more desaturated blue */
+    color: #fff;
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: #172A68 3px solid; /* An even darker shade for the border */
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    float: left;
+    margin-top: 0;
+}
+
+header .nav-links {
+    float: right;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+header .nav-links li {
+    display: inline;
+    padding: 0 20px;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+header a:hover {
+    color: #ADD8E6; /* Light Blue */
+}
+
+.download-btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: transparent;
+    border: 2px solid #fff; /* White border */
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 14px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    margin-left: 20px; /* Space from other nav links */
+}
+
+.download-btn:hover {
+    background: #fff; /* White fill on hover */
+    border-color: #fff;
+    color: #1E3A8A; /* Text color matches header blue on hover */
+}
+
+/* Sections */
+section {
+    padding: 120px 0 40px 0;
+    border-bottom: 1px solid #333; /* Darker border for dark mode */
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #ADD8E6; /* Light Blue for headings in dark mode */
+    font-size: 2.5em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Experience and Project Items */
+.experience-item, .project-item, .education-item {
+    background: #2a2a4a; /* Darker background for items */
+    margin-bottom: 20px;
+    padding: 20px;
+    border-left: 5px solid #0000CD; /* Medium Navy Blue */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    transition: all 0.3s ease-in-out;
+    color: #e0e0e0; /* Light text for item content */
+}
+
+.experience-item:hover, .project-item:hover, .education-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.experience-item h3, .project-item h3, .education-item h3 {
+    margin-top: 0;
+    color: #ADD8E6; /* Light Blue for item headings */
+}
+
+.experience-item .date, .education-item .date {
+    color: #bbb; /* Slightly darker light text for dates */
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+/* Project Filter */
+.filter-buttons {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.filter-buttons button {
+    background: #2a2a4a; /* Dark background for buttons */
+    border: 2px solid #0000CD;
+    color: #ADD8E6; /* Light Blue text for buttons */
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.filter-buttons button:hover,
+.filter-buttons button.active {
+    background: #0000CD;
+    color: #fff;
+}
+
+
+/* Skills */
+.skills-list {
+    text-align: center;
+}
+
+.skills-list span {
+    display: inline-block;
+    background: #0000CD; /* Medium Navy Blue */
+    color: #fff;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 20px;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+.skills-list span:hover {
+    background: #000080; /* Navy Blue */
+}
+
+/* Contact Section */
+#contact p {
+    text-align: center;
+    font-size: 1.1em;
+}
+
+
+/* Footer */
+footer {
+    background: #1E3A8A; /* A darker, more desaturated blue */
+    color: #fff;
+    text-align: center;
+    padding: 30px 0;
+}
+
+/* Links */
+a {
+    color: #ADD8E6; /* Light Blue for links in dark mode */
+    text-decoration: none;
+}
+
+a:hover {
+    color: #fff; /* White on hover for links */
+}
